@@ -4,6 +4,11 @@ iframe {
     display: none;
     border: 0;
     background-color: var(--bs-body-bg) !important;
+    animation: iframe-show .25s ease-out;
+}
+
+@keyframes iframe-show {
+    from { opacity: 0; }
 }
 
 @media (min-width: 576px) {
