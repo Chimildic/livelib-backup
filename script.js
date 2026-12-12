@@ -18,7 +18,6 @@ function onLoading() {
 }
 
 function onMessage(event) {
-    if (event.source !== iframeElement.contentWindow) return
     if (event.data?.type !== 'livelib-ready') return
     onReady()
 }
